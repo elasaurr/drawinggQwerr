@@ -1,7 +1,7 @@
 
   # Drawing App
 
-  This is a code bundle for Drawing App. 
+  This is a code bundle for Drawing App.
 
   ## Running the code
 
